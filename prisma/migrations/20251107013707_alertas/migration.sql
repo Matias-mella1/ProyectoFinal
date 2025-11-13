@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "Alerta" ALTER COLUMN "fecha_creacion" SET DEFAULT CURRENT_TIMESTAMP,
+ALTER COLUMN "fecha_creacion" SET DATA TYPE TIMESTAMP(3);

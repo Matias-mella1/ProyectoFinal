@@ -1,0 +1,2 @@
+-- AlterTable
+ALTER TABLE "Documento" ALTER COLUMN "fecha_creacion" SET DEFAULT CURRENT_TIMESTAMP;
